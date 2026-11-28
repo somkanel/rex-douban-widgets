@@ -6,7 +6,7 @@
       "id": "local.douban.film.interests",
       "title": "豆瓣影视片单",
       "description": "按豆瓣用户 ID 读取公开影视片单。",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "requiredVersion": "0.0.1",
       "author": "somkanel",
       "url": "https://raw.githubusercontent.com/somkanel/rex-douban-widgets/main/douban-interests.js"
